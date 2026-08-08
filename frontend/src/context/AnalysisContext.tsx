@@ -184,7 +184,7 @@ export function AnalysisProvider({ children }: { children: React.ReactNode }) {
       // Pass the raw percentage boundaries directly without premature fractional divisions
       formData.append("landmarks", JSON.stringify(landmarks));
 
-      const response = await fetch(`${API_BASE || 'http://127.0.0.1:8000'}/api/analyze`, {
+      const response = await fetch(`${API_BASE}/api/analyze`, {
         method: "POST",
         body: formData,
       });
