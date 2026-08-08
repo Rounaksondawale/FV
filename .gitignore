@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Next.js
+frontend/.next/
+frontend/node_modules/
+
+# Secrets
+creds.json
+.env
+.env.*
+!.env.example
+
+# OS
+.DS_Store
+Thumbs.db
+
+creds.json
+.env
+.env.*
+EDAI6_dump.txt

@@ -1,0 +1,17 @@
+{
+    "damaged_structures": [
+        {
+            "name": "posterior interosseous nerve",
+            "probability": 0.44
+        },
+        {
+            "name": "ulnar nerve",
+            "probability": 0.42
+        },
+        {
+            "name": "radial nerve (deep branch)",
+            "probability": 0.42
+        }
+    ],
+    "summary": "The fracture of the radius and ulna bones poses a significant risk to the surrounding neurovascular structures. The proximity of the Posterior Interosseous Nerve to the fracture site, particularly in the proximal and middle zones of the radius, increases the likelihood of nerve damage. The Ulnar Nerve, located medially and superficially in the distal forearm, is also at risk due to its close proximity to the fracture site. The Radial Nerve, specifically the deep branch, is vulnerable to compression and entrapment due to its posterolateral course. The angulation differences between the top and bottom angles of the fractures may lead to biomechanical instability, further increasing the risk of nerve and vessel compression. The risk of compartment syndrome is also a concern, particularly in the posterior compartment of the forearm. The displacement of the fracture fragments may lead to vessel compression, which can result in compromised blood flow to the affected limb. The overall severity of the fractures, classified as medium to high, necessitates careful consideration of the potential risks and complications. The clinical summary highlights the importance of thorough evaluation and management of the fractures to minimize the risk of damage to the surrounding neurovascular structures."
+}
