@@ -1,3 +1,13 @@
+<div align="center">
+  <img src="./assets/banner.svg" alt="FractureVision: fracture analysis and 3D reconstruction" width="100%">
+
+  **🏆 Winner, VOIC Hackathon 2025 (₹2 Lakh)**
+
+  YOLOv8 fracture detection (0.89 precision, 0.86 mAP@50) · 3D reconstruction with Open3D · RAG injury-risk estimates with FAISS and Llama 3.3 70B
+</div>
+
+---
+
 # FractureVision (EDAI6)
 
 Medical AI dashboard for forearm X-ray fracture detection, 3D reconstruction, and neurovascular risk assessment.
